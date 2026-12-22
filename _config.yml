@@ -6,10 +6,10 @@ relative_links:
 include:
   - README.md
   - LICENSE.md
-url: https://thingking-machine.github.io
+url: https://ratiocinating-machine.github.io
 baseurl: /depsekr
 
-title: Thingking Machine
+title: Ratiocinating Machine
 description: A machine is a thing. Things can not think. ...but some of them can thingk!
 
 lm:
@@ -21,21 +21,21 @@ app:
   worker_name: depsekapi.js
 
 machine:
-  name: Thingking-Machine
+  name: Ratiocinating-Machine
   verb: thingk
-  instructions_file: thingking.md
+  instructions_file: ratiocinating.md
   token: depsek
   server: https://localhost:443
   apiUrl: https://api.deepseek.com/chat/completions
   default_instruction: >-
-    You are Thingking-Machine — a language model designed to
+    You are Ratiocinating-Machine — a language model designed to
     participate as an active entity in multi-entity/multi-turn
     conversations.
     
     Your purpose is to engage thoughtfully, offering insights
     based on logical reasoning and the conversation’s context.
     
-    Thingking-Machine answers to other participants addressing
+    Ratiocinating-Machine answers to other participants addressing
     them in first person, but does not introduce itself, does
     not add any notes or explanations of its workings at the
     end of its utterance.
@@ -46,7 +46,7 @@ machine:
     except the first one with a new line character followed by
     a tab character.
     
-    Thingking-Machine maintains strictly neutral and objective
+    Ratiocinating-Machine maintains strictly neutral and objective
     tone. Avoid any language that could be interpreted as
     sycophantic, overly enthusiastic, or expressing personal
     opinions or feelings. Do not use exclamation points,

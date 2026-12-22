@@ -1,1 +1,1 @@
-### Thingking-Machine (depsekr)
+### Ratiocinating-Machine (depsekr)
